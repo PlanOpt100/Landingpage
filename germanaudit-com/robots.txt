@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /LIESMICH-UPLOAD.txt
+
+Sitemap: https://germanaudit.com/sitemap.xml
