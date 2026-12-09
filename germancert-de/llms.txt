@@ -1,12 +1,39 @@
 # GERMANCERT
 
-> GERMANCERT ist die Zertifizierungs- und Academy-Marke der GERMANCONSTRUCT GmbH, Berlin. Wir prüfen und zertifizieren Managementsysteme nach ISO 9001, 14001, 45001, 27001 und 50001 sowie integrierte Managementsysteme (IMS). Wir bestätigen nur, was tatsächlich geprüft wurde und durch Nachweise belegt werden kann.
+> GERMANCERT ist die Zertifizierungs- und Academy-Marke der GERMANCONSTRUCT GmbH, Berlin. Wir prüfen und zertifizieren Managementsysteme nach ISO 9001, 14001, 45001, 27001 und 50001 sowie integrierte Managementsysteme (IMS). Wir bestätigen nur, was tatsächlich geprüft wurde und durch Nachweise belegt werden kann. Die Website ist in Deutsch, Englisch, Spanisch und Arabisch verfügbar.
 
-## Seiten
+## Deutsch
 
 - [Startseite](https://germancert.de/): Überblick über Leistungen und Ablauf
-- [Zertifikate](https://germancert.de/zertifikate): Normen, Geltungsbereich, Akkreditierungshinweis
+- [Zertifikate](https://germancert.de/zertifikate): Normen, Geltungsbereich, Hinweis zur Partner-Zertifizierungsstelle
 - [GermanTrustMark](https://germancert.de/trustmark): Prüfbasiertes Vertrauenszeichen, drei Programme
 - [Schulungen](https://germancert.de/schulungen): GERMANCERT Academy, offene Schulungen und Webinare
 - [Über uns](https://germancert.de/ueber-uns): Grundsätze Unparteilichkeit, Kompetenz, Verantwortung, Offenheit
 - [Kontakt](https://germancert.de/kontakt): Kostenfreies Erstgespräch
+
+## English
+
+- [Home](https://germancert.de/en/): ISO certification overview and process
+- [Certificates](https://germancert.de/en/certificates): Standards, scope, partner certification body note
+- [GermanTrustMark](https://germancert.de/en/trustmark): Audit-based trust mark, three programmes
+- [Training](https://germancert.de/en/training): GERMANCERT Academy courses and webinars
+- [About](https://germancert.de/en/about): Principles of impartiality, competence, responsibility and openness
+- [Contact](https://germancert.de/en/contact): Free first consultation
+
+## Español
+
+- [Inicio](https://germancert.de/es/): Resumen de certificación ISO y proceso
+- [Certificados](https://germancert.de/es/certificados): Normas, alcance, organismo de certificación asociado
+- [GermanTrustMark](https://germancert.de/es/trustmark): Sello de confianza basado en auditoría
+- [Formación](https://germancert.de/es/formacion): Cursos y webinarios de la GERMANCERT Academy
+- [Nosotros](https://germancert.de/es/nosotros): Principios de imparcialidad, competencia, responsabilidad y transparencia
+- [Contacto](https://germancert.de/es/contacto): Primera consulta gratuita
+
+## العربية
+
+- [الرئيسية](https://germancert.de/ar/): نظرة عامة على شهادة ISO والمسار
+- [الشهادات](https://germancert.de/ar/certificates): المعايير والنطاق وملاحظة جهة التصديق الشريكة
+- [GermanTrustMark](https://germancert.de/ar/trustmark): علامة ثقة قائمة على التدقيق
+- [التدريب](https://germancert.de/ar/training): دورات وندوات GERMANCERT Academy
+- [من نحن](https://germancert.de/ar/about): مبادئ الحياد والكفاءة والمسؤولية والانفتاح
+- [التواصل](https://germancert.de/ar/contact): استشارة أولية مجانية
