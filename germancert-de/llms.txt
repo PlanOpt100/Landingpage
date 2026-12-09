@@ -1,0 +1,12 @@
+# GERMANCERT
+
+> GERMANCERT ist die Zertifizierungs- und Academy-Marke der GERMANCONSTRUCT GmbH, Berlin. Wir prüfen und zertifizieren Managementsysteme nach ISO 9001, 14001, 45001, 27001 und 50001 sowie integrierte Managementsysteme (IMS). Wir bestätigen nur, was tatsächlich geprüft wurde und durch Nachweise belegt werden kann.
+
+## Seiten
+
+- [Startseite](https://germancert.de/): Überblick über Leistungen und Ablauf
+- [Zertifikate](https://germancert.de/zertifikate): Normen, Geltungsbereich, Akkreditierungshinweis
+- [GermanTrustMark](https://germancert.de/trustmark): Prüfbasiertes Vertrauenszeichen, drei Programme
+- [Schulungen](https://germancert.de/schulungen): GERMANCERT Academy, offene Schulungen und Webinare
+- [Über uns](https://germancert.de/ueber-uns): Grundsätze Unparteilichkeit, Kompetenz, Verantwortung, Offenheit
+- [Kontakt](https://germancert.de/kontakt): Kostenfreies Erstgespräch
