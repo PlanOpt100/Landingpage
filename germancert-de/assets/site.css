@@ -164,3 +164,35 @@ html[dir="rtl"] .eyebrow,html[dir="rtl"] h1,html[dir="rtl"] h2{letter-spacing:0}
 /* Logo-Farben: Blau-Töne und Gelb als Akzent, Stufe Schwarz */
 footer{position:relative}
 footer::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#082048 0 33%,#0068A0 33% 66%,#00A8E8 66%)}
+
+/* Blau-Akzente (Logo: Navy, Blau, Hellblau), Gelb nicht mehr als Hauptakzent */
+:root{--navy:#082048;--blue:#0068A0;--sky:#00A8E8;--sky-soft:#E6F3FA}
+.btn,.band,.cta,.stamp,footer,.steps li::before{background-color:var(--navy)}
+.btn,.btn.ghost:hover{border-color:var(--navy)}
+.btn{background:var(--navy);border-color:var(--navy)}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.hero::after{background:radial-gradient(circle,rgba(0,168,232,.28),rgba(0,168,232,0) 68%)}
+h1 em{background:linear-gradient(transparent 62%,rgba(0,168,232,.35) 62%,rgba(0,168,232,.35) 92%,transparent 92%)}
+nav a[aria-current="page"]::after{background:var(--blue);box-shadow:none}
+.band li::after{color:var(--sky)}
+.num{background:var(--blue);color:#fff}
+.steps li::before{background:var(--navy);color:var(--sky)}
+.steps::before{background:repeating-linear-gradient(90deg,var(--blue) 0 8px,transparent 8px 14px)}
+.list-check li::before{background:var(--blue);box-shadow:none}
+.list-check li::after{border-color:#fff}
+.note{border-left-color:var(--blue);background:linear-gradient(90deg,rgba(0,104,160,.08),transparent 60%)}
+.cta .btn{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.cta .btn:hover{background:#FFFFFF;border-color:#FFFFFF}
+.cta::after{border-color:rgba(0,168,232,.16)}
+.stamp i{background:var(--sky)}
+footer h4{color:var(--sky)}
+footer a:hover{color:var(--sky)}
+.langs a[aria-current="true"]{background:var(--blue);color:#fff}
+.contact-box span{color:var(--blue)}
+
+/* Foto-Streifen unter dem Hero */
+.photo-strip{border-bottom:1px solid var(--line);overflow:hidden;background:var(--navy)}
+.photo-strip img{width:100%;height:340px;object-fit:cover;display:block;max-width:none}
+@media (max-width:560px){.photo-strip img{height:200px}}
