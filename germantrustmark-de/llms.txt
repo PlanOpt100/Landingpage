@@ -17,11 +17,11 @@
 - Öffentliches Zertifikatsregister: im Aufbau; Gültigkeit wird auf Anfrage per E-Mail bestätigt.
 
 ## Seiten
-- [Deutsch](https://germantrustmark.com/)
-- [English](https://germantrustmark.com/en.html)
-- [Español](https://germantrustmark.com/es.html)
-- [العربية](https://germantrustmark.com/ar.html)
-- [Impressum](https://germantrustmark.com/#impressum) · [Datenschutz](https://germantrustmark.com/#datenschutz) · [AGB](https://germantrustmark.com/#agb)
+- [Deutsch](https://www.germantrustmark.de/)
+- [English](https://www.germantrustmark.de/en.html)
+- [Español](https://www.germantrustmark.de/es.html)
+- [العربية](https://www.germantrustmark.de/ar.html)
+- [Impressum](https://www.germantrustmark.de/#impressum) · [Datenschutz](https://www.germantrustmark.de/#datenschutz) · [AGB](https://www.germantrustmark.de/#agb)
 
 ## Kontakt
 - E-Mail: post@germantrustmark.com

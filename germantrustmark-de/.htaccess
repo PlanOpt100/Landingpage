@@ -1,0 +1,40 @@
+# germantrustmark.de – Apache-Konfiguration (Server: Apache 2.4)
+
+RewriteEngine On
+
+# 1) Eine einzige Adresse: http -> https und ohne www -> www (301)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.germantrustmark.de%{REQUEST_URI} [L,R=301]
+
+# 2) /index.html ist eine Kopie der Startseite -> 301 auf /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [L,R=301]
+
+# 3) Alte Seite der bisherigen Website -> Anfrage-/Terminbereich der Startseite
+RewriteRule ^appointment\.html$ /#anfrage [L,R=301,NE]
+
+# 4) Komprimierung
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/xml image/svg+xml
+</IfModule>
+
+# 5) Caching: Dateien in /assets haben Hash-Namen und ändern sich nie
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "^[0-9a-f]{12}\.(woff2|webp|png)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+AddType font/woff2 .woff2
+AddType image/webp .webp
